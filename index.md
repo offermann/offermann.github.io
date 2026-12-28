@@ -9,7 +9,7 @@ I am a Senior Principal Product Manager in Berlin working on AI-ready data and c
 
 ## Articles
 
-- **[Unlocking Cross-Domain Decisions With an AI-Ready Data Layer](./unlocking-cross-domain-decisions)** (December 2026)
+- **[Unlocking Cross-Domain Decisions With an AI-Ready Data Layer](./unlocking-cross-domain-decisions.md)** (December 2026)
   Why siloed enterprise schemas break AI insight generation, and how to build an iterative, compliant context layer in 90-day slices.
 
 ## Connect
