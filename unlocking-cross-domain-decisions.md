@@ -14,7 +14,7 @@ Many enterprise datasets reflect the org chart, not the business. Product assort
 
 When you drop an AI agent on top of these silos, the structural debt turns into an ROI problem. Every domain brings its own grain, naming conventions, and business logic. Take a seemingly simple concept like "active customer." One team counts anyone who visited the site, while another counts only those who completed a purchase. Even the timeframe drifts: "past year" could mean the past 12 calendar months, or a rolling 365 days. And "purchase" itself hides edge cases, like whether partially or fully cancelled orders are included. Humans learn these unwritten rules through chats and years of context. AI agents do not.
 
-Organizations may try to buy their way out with better models, more prompt engineering, or piles of context. In practice, that fails when multiple sources overlap. When two tables both track search activity from slightly different upstream sources, adding more table descriptions still leaves the agent guessing which one to query. Larger context windows and higher inference costs do not resolve conflicting definitions. Instead, organizations pay twice: first for AI tooling and compute that produce confident but wrong answers, and again in analyst and engineering hours spent manually reconciling numbers after leadership loses trust in the output. Even when individual teams see local productivity gains from AI, those gains rarely reach the P\&L if cross-domain decisions still stall in manual reconciliation.
+Organizations may try to buy their way out with better models, more prompt engineering, or piles of context. In practice, that fails when multiple sources overlap. When two tables both track search activity from slightly different upstream sources, adding more table descriptions still leaves the agent guessing which one to query. Larger context windows and higher inference costs do not resolve conflicting definitions. Instead, organizations pay twice: first for AI tooling and compute that produce confident but wrong answers, and again in analyst and engineering hours spent manually reconciling numbers after leadership loses trust in the output. Even when individual teams see local productivity gains from AI, those gains rarely reach the P&L if cross-domain decisions still stall in manual reconciliation.
 
 ## Work Backward From Top 10–15 Questions
 
@@ -55,4 +55,3 @@ If you are leading a data or AI platform team, treat the first 90 days as a narr
 * **Ship eval gates and query-path compliance on day one.** Automate schema checks, metric reconciliation, golden-question evals, and policy boundaries before opening access to broader teams.
 
 Prove decision velocity on a narrow slice first, then expand the layer one quarter at a time.
-
