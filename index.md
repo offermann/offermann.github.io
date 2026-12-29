@@ -5,7 +5,7 @@ title: Writing
 
 # Data & AI Platform Patterns
 
-I am a Senior Principal Product Manager in Berlin working on AI-ready data and context layers, semantic consistency, automated eval gates, and compliant agentic data access in Europe.
+I am a Senior Principal Product Manager in Berlin. I make AI agents reliable enough for real business decisions, using shared data definitions, automated evals and compliant data access.
 
 ## Articles
 
