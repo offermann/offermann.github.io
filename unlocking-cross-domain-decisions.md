@@ -1,6 +1,12 @@
 ---
 layout: default
 title: Unlocking Cross-Domain Decisions With an AI-Ready Data Layer
+description: "AI agents fail when teams define the same data differently. How to start with 10–15 business questions and build the shared definitions, checks and access rules they need."
+image:
+  path: /assets/context-layer-preview.png
+  width: 2400
+  height: 1260
+  alt: "Layered context architecture for cross-domain AI"
 ---
 # Unlocking Cross-Domain Decisions With an AI-Ready Data Layer
 
